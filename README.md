@@ -92,4 +92,4 @@ pull request as its contributor.
 
 ## Licence
 
-Apache License 2.0. See [LICENSE](LICENSE).
+Licensed under the [Arcturus Public License v1.0](LICENSE) (`ArcPL-1.0`).
